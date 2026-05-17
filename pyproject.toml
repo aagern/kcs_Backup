@@ -1,0 +1,27 @@
+[project]
+name = "kcs-backup"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "pydantic>=2.7",
+    "typer>=0.12",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8",
+    "pytest-anyio>=0.0.0",
+    "anyio>=4",
+    "respx>=0.21",
+]
+
+[project.scripts]
+kcs-backup = "src.main:app"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

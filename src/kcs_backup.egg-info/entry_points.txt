@@ -1,0 +1,2 @@
+[console_scripts]
+kcs-backup = src.main:app
